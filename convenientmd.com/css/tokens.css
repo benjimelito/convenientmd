@@ -1,0 +1,73 @@
+/**
+ * SystemMiner Design Tokens
+ * Extracted from: https://convenientmd.com/
+ * Generated: 2026-04-30T17:33:31.039Z
+ * 
+ * Usage: Import this file in your index.css
+ * All tokens use --sm- prefix for namespacing
+ */
+
+:root {
+  /* ======================== */
+  /* Colors                   */
+  /* ======================== */
+  --sm-color-brand-primary: #feb52b; /* 75x */
+  --sm-color-brand-background: #ffffff; /* 60x */
+  --sm-color-brand-textprimary: #111111; /* 30x */
+  --sm-color-brand-secondary: #155ccf; /* 30x */
+  --sm-color-rgb-0-0-0: rgb(0,0,0); /* 28x */
+  --sm-color-rgb-245-245-245: rgb(245,245,245); /* 12x */
+  --sm-color-rgb-255-255-255: rgb(255,255,255); /* 8x */
+  --sm-color-rgba-0-0-0-0-3: rgba(0,0,0,0.3); /* 4x */
+  --sm-color-e23701: #e23701; /* 2x */
+  --sm-color-rgb-229-227-223: rgb(229,227,223); /* 2x */
+  --sm-color-rgb-26-115-232: rgb(26,115,232); /* 2x */
+  --sm-color-rgb-230-230-230: rgb(230,230,230); /* 2x */
+
+  /* ======================== */
+  /* Typography               */
+  /* ======================== */
+  --sm-font-family-1: Times New Roman; /* 90x */
+  --sm-font-heading-2: 16px; /* 90x */
+  --sm-font-family-3: Macklin Sans; /* 60x */
+  --sm-font-family-4: Macklin Display; /* 40x */
+  --sm-font-family-5: Roboto; /* 40x */
+  --sm-font-heading-6: 40px; /* 30x */
+  --sm-font-size-7: 48px; /* 21x */
+  --sm-font-body-8: 18px; /* 20x */
+  --sm-font-heading-9: 64px; /* 20x */
+  --sm-font-family-10: Roboto, Arial, sans-serif; /* 14x */
+  --sm-font-size-11: 10px; /* 12x */
+  --sm-font-body-12: 28px; /* 10x */
+  --sm-font-heading-13: 92.5px; /* 10x */
+  --sm-font-family-14: inherit; /* 4x */
+  --sm-font-size-15: 15px !important; /* 2x */
+  --sm-font-size-16: 11px; /* 2x */
+  --sm-font-size-17: 46px; /* 1x */
+  --sm-font-size-18: 44px; /* 1x */
+
+  /* ======================== */
+  /* Spacing                  */
+  /* ======================== */
+  --sm-spacing-xs: 0px; /* 86x */
+  --sm-spacing-xs-1: 4px; /* 30x */
+  --sm-spacing-sm: 8px; /* 30x */
+  --sm-spacing-sm-3: 6px; /* 20x */
+  --sm-spacing-xs-4: 1px; /* 10x */
+  --sm-spacing-md: 10px; /* 4x */
+  --sm-spacing-xs-6: 0px 5px; /* 4x */
+  --sm-spacing-md-7: 12px; /* 2x */
+  --sm-spacing-xs-8: -1px; /* 2x */
+
+  /* ======================== */
+  /* Effects                  */
+  /* ======================== */
+  --sm-radius-1: 8px; /* 30x */
+  --sm-radius-2: 12px; /* 20x */
+  --sm-radius-3: 30px; /* 15x */
+  --sm-radius-4: 10px; /* 10x */
+  --sm-radius-5: 2px; /* 4x */
+  --sm-shadow-6: rgba(0, 0, 0, 0.3) 0px 1px 4px -1px; /* 4x */
+  --sm-radius-7: 0px; /* 2x */
+
+}

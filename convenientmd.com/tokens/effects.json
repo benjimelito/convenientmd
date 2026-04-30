@@ -1,0 +1,66 @@
+{
+  "radius-1": {
+    "value": "8px",
+    "description": "Observed 30x on https://convenientmd.com/post_tag-sitemap.xml, https://convenientmd.com/region-sitemap.xml, https://convenientmd.com/provider-location-sitemap.xml",
+    "usageCount": 30,
+    "observedOn": [
+      "https://convenientmd.com/post_tag-sitemap.xml",
+      "https://convenientmd.com/region-sitemap.xml",
+      "https://convenientmd.com/provider-location-sitemap.xml"
+    ]
+  },
+  "radius-2": {
+    "value": "12px",
+    "description": "Observed 20x on https://convenientmd.com/locations/portsmouth-nh-urgent-care, https://convenientmd.com/locations/bedford-nh-urgent-care",
+    "usageCount": 20,
+    "observedOn": [
+      "https://convenientmd.com/locations/portsmouth-nh-urgent-care",
+      "https://convenientmd.com/locations/bedford-nh-urgent-care"
+    ]
+  },
+  "radius-3": {
+    "value": "30px",
+    "description": "Observed 15x on https://convenientmd.com, https://convenientmd.com/locations/portsmouth-nh-urgent-care, https://convenientmd.com/locations/bedford-nh-urgent-care",
+    "usageCount": 15,
+    "observedOn": [
+      "https://convenientmd.com",
+      "https://convenientmd.com/locations/portsmouth-nh-urgent-care",
+      "https://convenientmd.com/locations/bedford-nh-urgent-care"
+    ]
+  },
+  "radius-4": {
+    "value": "10px",
+    "description": "Observed 10x on https://convenientmd.com",
+    "usageCount": 10,
+    "observedOn": [
+      "https://convenientmd.com"
+    ]
+  },
+  "radius-5": {
+    "value": "2px",
+    "description": "Observed 4x on https://convenientmd.com/locations/portsmouth-nh-urgent-care, https://convenientmd.com/locations/bedford-nh-urgent-care",
+    "usageCount": 4,
+    "observedOn": [
+      "https://convenientmd.com/locations/portsmouth-nh-urgent-care",
+      "https://convenientmd.com/locations/bedford-nh-urgent-care"
+    ]
+  },
+  "shadow-6": {
+    "value": "rgba(0, 0, 0, 0.3) 0px 1px 4px -1px",
+    "description": "Observed 4x on https://convenientmd.com/locations/portsmouth-nh-urgent-care, https://convenientmd.com/locations/bedford-nh-urgent-care",
+    "usageCount": 4,
+    "observedOn": [
+      "https://convenientmd.com/locations/portsmouth-nh-urgent-care",
+      "https://convenientmd.com/locations/bedford-nh-urgent-care"
+    ]
+  },
+  "radius-7": {
+    "value": "0px",
+    "description": "Observed 2x on https://convenientmd.com/locations/portsmouth-nh-urgent-care, https://convenientmd.com/locations/bedford-nh-urgent-care",
+    "usageCount": 2,
+    "observedOn": [
+      "https://convenientmd.com/locations/portsmouth-nh-urgent-care",
+      "https://convenientmd.com/locations/bedford-nh-urgent-care"
+    ]
+  }
+}
